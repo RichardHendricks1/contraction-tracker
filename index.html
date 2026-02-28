@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤰 宫缩记录</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🤰 宫缩记录</h1>
+            <p class="subtitle">记录每次宫缩，掌握分娩节奏</p>
+        </header>
+
+        <div class="status-section">
+            <div class="status-card" id="statusCard">
+                <div class="status-icon" id="statusIcon">😴</div>
+                <div class="status-text">
+                    <div class="status-title" id="statusTitle">未开始记录</div>
+                    <div class="status-time" id="statusTime">--:--</div>
+                </div>
+            </div>
+            
+            <div class="current-duration" id="currentDuration" style="display: none;">
+                <div class="duration-label">本次持续时间</div>
+                <div class="duration-value" id="durationValue">00:00</div>
+            </div>
+        </div>
+
+        <div class="main-section">
+            <button id="contractionButton" class="contraction-button" idle>
+                <span class="button-icon">🎯</span>
+                <span class="button-text" id="buttonText">开始记录宫缩</span>
+            </button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">本次持续</div>
+                <div class="stat-value" id="lastDuration">--</div>
+                <div class="stat-sub">秒</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-label">距离上次</div>
+                <div class="stat-value" id="lastInterval">--</div>
+                <div class="stat-sub">分钟</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-label">1小时次数</div>
+                <div class="stat-value" id="hourlyCount">0</div>
+                <div class="stat-sub">次</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-label">平均持续</div>
+                <div class="stat-value" id="avgDuration">--</div>
+                <div class="stat-sub">秒</div>
+            </div>
+        </div>
+
+        <div class="recent-section">
+            <h2 class="section-title">📝 最近记录</h2>
+            <div id="recentList" class="recent-list">
+                <!-- 最近记录将在这里动态生成 -->
+            </div>
+            <button id="clearHistoryBtn" class="btn btn-clear">清空记录</button>
+        </div>
+
+        <div class="tips-section">
+            <h2 class="section-title">💡 宫缩知识</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <span class="tip-text">每次宫缩持续30-90秒为正常</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <span class="tip-text">初产妇间隔5-6分钟，经产妇3-4分钟</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <span class="tip-text">1小时内宫缩≥6次，可能是分娩征兆</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <span class="tip-text">宫缩规律、持续加重时，及时就医</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <span class="tip-text">破水或出血，立即就医</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
