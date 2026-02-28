@@ -10,3 +10,7 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# PWA icons (temporarily ignore until added)
+icons/*.png
+!icons/README.md
